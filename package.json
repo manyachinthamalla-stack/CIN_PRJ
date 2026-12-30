@@ -1,0 +1,13 @@
+{
+  "name": "cin-checker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "test": "node --test"
+  }
+}
