@@ -2,6 +2,13 @@
 
 A batch format checker for Indian Corporate Identity Numbers (CINs) and Limited Liability Partnership Identification Numbers (LLPINs). It decodes the information carried by each identifier using local validation rules.
 
+**Live demo:** [https://cinproject.vercel.app](https://cinproject.vercel.app)
+
+## AI conversation
+
+- [Original Codex chat export (Markdown)](ai-chats/codex-chat.md)
+- [Shared Codex conversation](https://chatgpt.com/s/cx_6b34fc342bf881918fc1204eb3bbadf9)
+
 ## Run locally
 
 Use Node.js 22 or a compatible newer version. No dependency installation or database setup is required.
